@@ -1,0 +1,25 @@
+# Local environment files and credentials (never commit)
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+.envrc.*
+.dev.vars
+.dev.vars.*
+
+# Keep safe example templates trackable
+!.env.example
+!.env.sample
+!.env.template
+!*.env.example
+!*.env.sample
+!*.env.template
+
+# Signing credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore

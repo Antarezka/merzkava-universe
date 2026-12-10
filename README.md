@@ -24,7 +24,7 @@ Accents: warm yellow #FFE066 and coral #F25C54. Teasers only; deep lore stays in
 
 ### ✦ READY-TO-COPY ROLEPLAY HASH ✦
 
-**Latest pinned source:** `a6ab88c`
+**Latest pinned source:** `9780e5f`
 
 </div>
 <!-- RP_SOURCE_END -->
